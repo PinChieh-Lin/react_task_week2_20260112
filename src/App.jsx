@@ -12,8 +12,8 @@ const API_PATH = import.meta.env.VITE_API_PATH;
 
 function App() {
   const [formData, setFormData] = useState({
-    username: "p55482301@yahoo.com.tw",
-    password: "dingdong",
+    username: "",
+    password: "",
   });
   const [isAuth, setIsAuth] = useState(false);
   const [products, setProducts] = useState([]);
